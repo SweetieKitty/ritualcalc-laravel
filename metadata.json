@@ -1,0 +1,6 @@
+{
+  "name": "RitualCalc — Калькулятор вартості похорону",
+  "description": "Калькулятор кошторису ритуальних послуг з валідацією, оптовими та віковими знижками, формуванням чеку та журналом останніх 10 замовлень.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
